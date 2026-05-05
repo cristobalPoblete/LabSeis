@@ -11,6 +11,7 @@ public class Main {
 
         DepartamentoProduccion.MostrarArtistas();
 
+
         System.out.println("DepartamentoMarketing y DepartamentoProduccion ocupan el mismo espacio?");
         System.out.println(DepartamentoMarketing == DepartamentoProduccion);
 
